@@ -1,6 +1,6 @@
 const TOOLS = [
   {
-    "name": "Symått",
+    "name": "Mätsticka",
     "slug": "symatt",
     "idx": 0,
     "what": "En liten måttmall med skala och urtag för fasta mått.",
@@ -228,7 +228,7 @@ const TOOLS = [
     "slug": "virknal",
     "idx": 8,
     "what": "Ett skaft med en krok som fångar garnet.",
-    "use": "Virka ihop öglor till maskor. Här visas hur du gör en luftmaska.",
+    "use": "Använd virknålen för att virka luftmaskor och fastmaskor. Demonstrationen visar en luftmaska.",
     "parts": "Kroken fångar garnet och skaftet håller öglan medan du arbetar.",
     "why": "Varje gång du drar garnet genom öglan bildas en ny maska i kedjan.",
     "example": "Börja virka en kedja av luftmaskor.",
